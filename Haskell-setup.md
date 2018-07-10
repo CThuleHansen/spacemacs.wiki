@@ -12,7 +12,7 @@ This page describes my Haskell setup that consists of spacemacs, dante, cabal, a
 6. Create shell.nix: `cabal2nix --shell . > shell.nix` (this now includes the text module)
 7. Build using nix: `nix-shell` followed by `cabal build`
 
-TODO:
+**TODO:**
 * Understand how to define a snapshot of packages to use when building the haskell application, such that it is independent of other haskell projects
 
 # Dante in Spacemacs
@@ -22,6 +22,9 @@ The layer is available here https://github.com/CThuleHansen/spacemacs/tree/maste
 1. Place the directory thule in the same directory as .spacemacs.  
   It can be symlinked
 2. Add `thule` to `dotspacemacs-configuration-layers` in the `.spacemacs` file
+
+**TODO:**
+* Setup Dante to use the local nix environment
 
 # Resources
 Useful links:
