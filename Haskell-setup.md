@@ -14,6 +14,7 @@ This page describes my Haskell setup that consists of spacemacs, dante, cabal, a
 
 **TODO:**
 * Understand how to define a snapshot of packages to use when building the haskell application, such that it is independent of other haskell projects
+* Cabal build or cabal new-build?
 
 # Dante in Spacemacs
 I have created a private layer that configures dante and haskell-mode.  
