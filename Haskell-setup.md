@@ -34,6 +34,6 @@ Useful links:
 # Thanks
 * Thank you to Tony Morris (@dibblego on twitter) for support
 * Thank you to Filippo Sestini (@FilippoSestini on twitter) for proposing dante
-* Thank you to rotaerk from #nixos on Freenode for explaining a lot of nix/haskell functionality
+* Thank you to rotaerk from #nixos on Freenode for explaining answering questions on the intersection between nix and cabal (log here: https://github.com/CThuleHansen/spacemacs/issues/1)
 
 # Questions:
