@@ -29,5 +29,11 @@ Useful links:
 * https://nixos.org/nixpkgs/manual/#how-to-create-a-development-environment
 * https://www.kuznero.com/posts/nixos/haskell-devexp-in-nixos.html
 * https://github.com/shajra/example-nix
+* https://qfpl.io/projects/infra/
+
+# Thanks
+* Thank you to Tony Morris (@dibblego on twitter) for support
+* Thank you to Filippo Sestini (@FilippoSestini on twitter) for proposing dante
+* Thank you to rotaerk from #nixos on Freenode for explaining a lot of nix/haskell functionality
 
 # Questions:
